@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org">
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="area.css">
+<script defer src="leaflet.js"></script>
+<script defer src="area.js"></script>
+<title>Select an offline map area</title>
+</head>
+<body>
+<div id="map" aria-label="Interactive street map"></div>
+<div id="drawing" hidden></div>
+<div id="controls">
+  <button id="draw" type="button">Draw area</button>
+  <span id="help" aria-live="polite">Move and zoom the map to find your area.</span>
+</div>
+</body>
+</html>
