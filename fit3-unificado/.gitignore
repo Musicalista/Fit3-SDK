@@ -1,0 +1,20 @@
+# Builds and externally supplied Android modules
+*.apk
+*.idsig
+build/
+local-inputs/
+
+# Signing material and local settings
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
+local.properties
+
+# Development tools
+.idea/
+.vscode/
+.gradle/
+__pycache__/
